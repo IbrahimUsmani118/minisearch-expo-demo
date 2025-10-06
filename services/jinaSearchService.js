@@ -1,7 +1,7 @@
 // Jina AI Search Service - Uses the official Jina AI search API
 export class JinaSearchService {
   constructor() {
-    this.apiKey = process.env.EXPO_PUBLIC_JINA_API_KEY || '';
+    this.apiKey = 'jina_4514d45cd27f4e8c8b093814bfe4031fHvS-KajBS-HEhanuLSzKVXKA1eEb';
     this.baseUrl = 'https://s.jina.ai/';
   }
 

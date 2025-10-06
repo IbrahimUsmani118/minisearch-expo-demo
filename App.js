@@ -51,7 +51,7 @@ function SearchScreen({ navigation }) {
     // Initialize Jina AI for search functionality
     const jina = new JinaAI({
       secrets: {
-        'jinachat-secret': process.env.EXPO_PUBLIC_JINA_API_KEY || '',
+        'jinachat-secret': 'jina_4514d45cd27f4e8c8b093814bfe4031fHvS-KajBS-HEhanuLSzKVXKA1eEb',
       },
     });
     setJinaAI(jina);
